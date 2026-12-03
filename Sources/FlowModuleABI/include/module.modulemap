@@ -1,0 +1,4 @@
+module FlowModuleABI {
+    header "flow_module.h"
+    export *
+}
