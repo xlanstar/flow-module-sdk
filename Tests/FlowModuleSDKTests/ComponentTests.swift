@@ -185,7 +185,7 @@ struct VideoDecoderTests {
         #expect(sample.host.logs.last == TestHost.LogEntry(.info, "held 2 background true"))
     }
 
-    @Test func refusesAnOutputFormatNotAccepted() throws {
+    @Test func refusesAnOutputFormatNotAccepted() {
         var bad = format
         bad.codec = "sample-bad"
         #expect(throws: ModuleError(.failed, "output format \(VideoPixelFormat.p010.rawValue) is not accepted")) {
